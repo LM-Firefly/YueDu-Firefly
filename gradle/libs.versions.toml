@@ -43,7 +43,7 @@ preference = "1.2.1"
 #noinspection NewerVersionAvailable
 protobufJavalite = "4.35.1"
 quickChineseTransfer = "0.2.17"
-re2j = "1.8"
+re2j = "1.9"
 #noinspection GradleDependency
 recyclerview = "1.4.0"
 # 新版本使用了 Android 8 以下无法编译的 VarHandle.compareAndExchange 方法

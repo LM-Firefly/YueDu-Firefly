@@ -41,7 +41,7 @@ preference = "1.2.1"
 #noinspection NewerVersionAvailable
 # hutool = "5.8.44"
 #noinspection NewerVersionAvailable
-protobufJavalite = "4.35.1"
+protobufJavalite = "4.37.0"
 quickChineseTransfer = "0.2.17"
 re2j = "1.8"
 #noinspection GradleDependency

@@ -40,7 +40,7 @@
     "eslint-plugin-vue": "^10.11.1",
     "npm-run-all2": "^9.0.3",
     "prettier": "^3.9.10",
-    "sass-embedded": "^1.105.2",
+    "sass-embedded": "^2.3.0",
     "typescript": "^6.0.3",
     "unplugin-auto-import": "^20.3.0",
     "unplugin-icons": "^22.5.0",
